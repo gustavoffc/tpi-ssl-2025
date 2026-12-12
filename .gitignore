@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+*.spec
+# tablas que PLY regenera solo
+parsetab.py
+parser.out
+*.html.tmp
